@@ -41,7 +41,7 @@ main {
  flex-direction: column;
 }
 
-main > :not(picture, .grid-photos) {
+main > :not(picture, .grid-photos, .grid-scroll) {
  display: block;
  margin-right: auto;
  margin-left: auto;
@@ -144,4 +144,16 @@ footer {
     display: flex;
     gap: 15px;
   }
+}
+
+/* ----------------------------------------------------------
+   Grid scroll
+   ------------------------------------------------------- */
+
+.grid-scroll {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: nowrap;
+  overflow-x: auto;
 }
